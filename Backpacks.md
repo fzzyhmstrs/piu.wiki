@@ -1,4 +1,4 @@
-##NOTE
+## NOTE
 All advanced packs start from any other advanced pack, effectively "swapping" the bag out. The old bag is left behind! Here are the packs that are swappable:
 
 ![tag_item_pack_it_up_large_backpacks](https://user-images.githubusercontent.com/72876796/206949286-2d583cf3-098c-4889-8eed-3ab3e0bbadfa.png)
