@@ -7,11 +7,20 @@
 ### Plantpack Bag
 ![plantpack_bag_2](https://user-images.githubusercontent.com/72876796/207198569-b43ca301-6dc3-4a8e-8fce-a4331b1fc0dc.png)
 
+### Iron Armorpack Bag
+![iron_armorpack_bag](https://user-images.githubusercontent.com/72876796/208278893-cce7e677-cbb6-4129-ad9e-e2977a38b68f.png)
+
 ### Large Backpack Bag
 ![large_backpack_bag](https://user-images.githubusercontent.com/72876796/206948821-6f22fc52-02a3-4382-85ea-c88a04675efe.png)
 
 ### Extreme Backpack Bag
 ![extreme_backpack_bag](https://user-images.githubusercontent.com/72876796/206948846-bb7e7680-4763-472e-83d2-c6ce6e0bd098.png)
+
+### Golden Armorpack Bag
+![golden_armorpack_bag](https://user-images.githubusercontent.com/72876796/208278900-18fc8304-f3eb-47c9-b0cb-cefe04bc889f.png)
+
+### Netherite Armorpack Bag
+![netherite_armorpack_bag](https://user-images.githubusercontent.com/72876796/208278905-70dfcf84-93e2-4a99-a7ec-74d9cf4c4866.png)
 
 ### Blockpack Bag
 ![blockpack_bag](https://user-images.githubusercontent.com/72876796/206948864-867e8eeb-c382-4aee-b292-89efc7f777ee.png)
