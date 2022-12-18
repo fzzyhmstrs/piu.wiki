@@ -1,6 +1,6 @@
 ### Welcome to Pack It Up!
 
-A simple backpack mod about making choices. Check out the recipe pages for info on crafting your packs!
+A simple backpack mod about making choices. Check out the recipe pages for info on crafting your packs! Press B to open your armorpack, if you have one in the chest slot, otherwise it will open the first pack found in the natural filling order in your inventory.
 
 |Pack|Name|Description|
 |---|---|---|
