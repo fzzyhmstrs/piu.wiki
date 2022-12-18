@@ -1,11 +1,11 @@
 ## NOTE
 The lower tier packs can all be used to advance to the Large Backpack and beyond, and all of them except the base backpack can be swapped. Here are the basic packs:
 
-![tag_item_pack_it_up_small_backpacks](https://user-images.githubusercontent.com/72876796/207197484-f8f097c5-8e3a-425d-b869-162c7d788eb0.png)
+![tag_item_pack_it_up_small_backpacks_2](https://user-images.githubusercontent.com/72876796/208278859-f66b88a4-46c5-4064-816e-7efc2aaa9a5d.png)
 
 All advanced packs start from any other advanced pack, effectively "swapping" the bag out. The old bag is left behind! Here are the advanced packs that are swappable:
 
-![tag_item_pack_it_up_large_backpacks_2](https://user-images.githubusercontent.com/72876796/207198099-7513a5a5-b4bd-472a-84bc-7aea02fd1868.png)
+![tag_item_pack_it_up_large_backpacks_3](https://user-images.githubusercontent.com/72876796/208278862-cbbc7d05-6a43-4c42-9d8c-7e53e54045f6.png)
 
 The large backpack can act as a "bridge" back and forth, allowing you to downgrade your pack if desired.
 
@@ -20,6 +20,9 @@ The large backpack can act as a "bridge" back and forth, allowing you to downgra
 ### Plantpack
 ![plantpack_packing_2](https://user-images.githubusercontent.com/72876796/207197457-ac21365e-5a45-43bf-b7b8-f1017b31a8d5.png)
 
+## Iron Armorpack
+![iron_armorpack_packing](https://user-images.githubusercontent.com/72876796/208278870-a69803e9-9a9e-438f-9534-b7552cb0dcb4.png)
+
 ## Advanced Packs
 
 ### Large Backpack
@@ -27,6 +30,12 @@ The large backpack can act as a "bridge" back and forth, allowing you to downgra
 
 ### Extreme Backpack
 ![extreme_backpack_packing](https://user-images.githubusercontent.com/72876796/206949329-56531db3-a0e2-43b6-ac54-7396d8322dae.png)
+
+### Golden Armorpack
+![golden_armorpack_packing](https://user-images.githubusercontent.com/72876796/208278875-b530ce3c-1d70-4b28-9f92-ca94692297cb.png)
+
+### Netherite Armorpack
+![netherite_armorpack_packing](https://user-images.githubusercontent.com/72876796/208278879-ace96a47-5a16-4d1c-8048-37309d533678.png)
 
 ### Blockpack
 ![blockpack_packing](https://user-images.githubusercontent.com/72876796/206949358-781e2e8e-1cbd-4a65-b625-15789deb81c7.png)
