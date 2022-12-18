@@ -7,6 +7,9 @@ A simple backpack mod about making choices. Check out the recipe pages for info 
 |![](https://i.imgur.com/jsGv5sP.png)|Backpack|Your run of the mill pack. Holds 2 rows or any item.|
 |![](https://i.imgur.com/7bNCT8I.png)|Large Backpack|Larger basic pack. Holds 4 rows of items. All specialized packs derive from this.|
 |![](https://i.imgur.com/hRZj1Mv.png)|Extreme Backpack|High Tier basic pack. Hold 6 rows of stuff.|
+|![](https://i.imgur.com/jIJODvp.png)|Iron Armorpack|Small armorpack. Can be worn in the chest slot and provides 3 armor|
+|![](https://i.imgur.com/SiR3vk5.png)|Golden Armorpack|Medium armorpack. Can be worn in the chest slot and provides 4 armor|
+|![](https://i.imgur.com/e4idS43.png)|Netherite Armorpack|High tier armorpack. Can be worn in the chest slot and provides 6 armor and 2 armor toughness|
 |![](https://i.imgur.com/AaPDvSW.png)|Blockpack|Holds blocks. Can store 3 rows of stacks of 256 blocks.|
 |![](https://i.imgur.com/2ACpLBy.png)|Orepack|Like the blockpack, but can only hold ore blocks, raw ores, and gems. Stacks to 256.|
 |![](https://i.imgur.com/DDWtP5A.png)|Enderpack|A portable ender chest. Links to the players normal ender chest inventory.|
