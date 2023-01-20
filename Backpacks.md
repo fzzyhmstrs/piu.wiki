@@ -1,7 +1,7 @@
 ## NOTE
 The lower tier packs can all be used to advance to the Large Backpack and beyond, and all of them except the base backpack can be swapped. Here are the basic packs:
 
-![tag_item_pack_it_up_small_backpacks_2](https://user-images.githubusercontent.com/72876796/208278859-f66b88a4-46c5-4064-816e-7efc2aaa9a5d.png)
+![tag_item_pack_it_up_small_backpacks](https://user-images.githubusercontent.com/72876796/213777755-e8efacfe-42ab-4464-a8b8-4fc8ca1eb265.png)
 
 All advanced packs start from any other advanced pack, effectively "swapping" the bag out. The old bag is left behind! Here are the advanced packs that are swappable:
 
@@ -16,6 +16,9 @@ The large backpack can act as a "bridge" back and forth, allowing you to downgra
 
 ### Lunchpack
 ![lunchpack_packing_2](https://user-images.githubusercontent.com/72876796/207197438-3a4cf316-be31-4d23-8cf0-dc3ffae670da.png)
+
+### Cactuspack
+![cactuspack_packing](https://user-images.githubusercontent.com/72876796/213777833-41f35bdf-24b8-4d69-8d73-9e60322982ac.png)
 
 ### Plantpack
 ![plantpack_packing_2](https://user-images.githubusercontent.com/72876796/207197457-ac21365e-5a45-43bf-b7b8-f1017b31a8d5.png)
