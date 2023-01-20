@@ -13,6 +13,7 @@ A simple backpack mod about making choices. Check out the recipe pages for info 
 |![](https://i.imgur.com/AaPDvSW.png)|Blockpack|Holds blocks. Can store 3 rows of stacks of 256 blocks.|
 |![](https://i.imgur.com/2ACpLBy.png)|Orepack|Like the blockpack, but can only hold ore blocks, raw ores, and gems. Stacks to 256.|
 |![](https://i.imgur.com/DDWtP5A.png)|Enderpack|A portable ender chest. Links to the players normal ender chest inventory.|
+|![](https://i.imgur.com/mLenyjY.png)|Cactuspack|A portable trash. Voids items that have been placed in it when the GUI closes.|
 |![](https://i.imgur.com/0WaFkm0.png)|Plantpack|Holds 3 rows of flowers, saplings, logs, and other planty things. Stacks hold 256 items.|
 |![](https://i.imgur.com/ep5VQLF.png)|Magicpack|Holds 3 rows of Enchanted books, potions, and tipped arrows. Can hold up to 256 items, or 4x an items normal limit.|
 |![](https://i.imgur.com/pnlp7cu.png)|Lunchpack|Holds 3 rows of food items. Up to 256 per stack.|
