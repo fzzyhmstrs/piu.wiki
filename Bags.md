@@ -4,6 +4,9 @@
 ### Lunchpack Bag
 ![lunchpack_bag_2](https://user-images.githubusercontent.com/72876796/207198153-97acfe57-3e4f-45d8-88f4-357148904d58.png)
 
+### Cactuspack Bag
+![cactuspack_bag](https://user-images.githubusercontent.com/72876796/213777931-4da89aa5-7fcc-4847-aba9-e126f4edcd25.png)
+
 ### Plantpack Bag
 ![plantpack_bag_2](https://user-images.githubusercontent.com/72876796/207198569-b43ca301-6dc3-4a8e-8fce-a4331b1fc0dc.png)
 
