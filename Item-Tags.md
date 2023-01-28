@@ -19,3 +19,6 @@ Adding to a tag is easy-peasy! Make a datapack following instructions you can fi
 	]
 }
 ```
+
+Below is an example of the subfolders you'll need inside your data pack, as well as an example plant_items.json file.
+![image](https://user-images.githubusercontent.com/72876796/215296581-be65d982-0d73-4b13-aea8-b902921d0a13.png)
